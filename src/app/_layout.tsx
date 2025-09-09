@@ -12,7 +12,6 @@ import { changeAppLanguage } from '@src/i18n/i18n.config'
 import { useEffect } from 'react'
 import '@/global.css'
 import AppThemeProvider from '@src/presentation/context/AppThemeContext'
-import useNetworkStatusTracking from '@src/presentation/hook/useNetworkStatusTracking'
 
 SplashScreen.preventAutoHideAsync()
 
